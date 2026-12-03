@@ -125,4 +125,4 @@ The app reads the small files in `app_data/`. The raw, scraped and intermediate 
 
 ## Planned next
 
-Custom weights, a compare view, reset filters and a share link; diesel data for the top models; fixing the official links. Later ideas: a power and torque filter once the data exists, on-road price, a features filter and a resale-value model. None of these are built yet.
+Custom weights, a compare view, reset filters and a share link; diesel data for the top models; fixing the official links. Later ideas: a power and torque filter once the data exists, on-road price, a features filter and a resale-value model. None of these are built yet. Basically will try to fill the known gaps.
