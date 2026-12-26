@@ -2,6 +2,7 @@ import math
 import sys
 from html import escape
 from pathlib import Path
+from ui_extras import render_top_bar
 
 import pandas as pd
 import streamlit as st
@@ -472,6 +473,7 @@ def qa_panel(cities: list):
 def main() -> None:
     st.set_page_config(page_title=f"{APP_NAME} | Car recommender for India", page_icon="🚗", layout="wide")
     st.markdown(STYLE, unsafe_allow_html=True)
+    render_top_bar()
     st.title(APP_NAME)
     st.markdown(f"**{TAGLINE}**")
     st.caption(
