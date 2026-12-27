@@ -15,7 +15,7 @@ The free hosted app goes to sleep when nobody is using it, so the first load can
 ## About panel and light/dark mode
 
 - **About** (top right of the app) explains in simple terms what CRAMAS is, how to use it, how to read the ratings and what it does not do.
-- **Light mode** switch (top right). Dark is the default. Light mode is applied per visitor and remembered in the URL (`?theme=light`).
+- **Light mode** switch (top right). Dark is the default. But there is an option to turn on to light mode.
 
 ## Screenshots
 
