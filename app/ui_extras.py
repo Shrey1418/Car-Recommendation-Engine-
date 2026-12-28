@@ -8,7 +8,7 @@ import streamlit as st
 
 TOPBAR_CSS = """
 <style>
-.st-key-topbar { margin-top: -1.2rem; margin-bottom: -0.4rem; }
+.st-key-topbar { margin-top: 0; margin-bottom: 0.25rem; padding-top: 0.25rem; }
 .st-key-topbar [data-testid="stHorizontalBlock"] { justify-content: flex-end;
   align-items: center; gap: 0.75rem; }
 .st-key-topbar [data-testid="stColumn"] { flex: 0 0 auto !important;
