@@ -12,11 +12,6 @@ This is a personal portfolio project, not financial advice.
 
 The free hosted app goes to sleep when nobody is using it, so the first load can take about 30 seconds.
 
-## About panel and light/dark mode
-
-- **About** (top right of the app) explains in simple terms what CRAMAS is, how to use it, how to read the ratings and what it does not do.
-- **Light mode** switch (top right). Dark is the default. But there is an option to turn on to light mode.
-
 ## Screenshots
 
 **Quick Q&A**
@@ -40,6 +35,8 @@ The free hosted app goes to sleep when nobody is using it, so the first load can
 - Shows safety with crash-test scores from Global NCAP and Bharat NCAP, with newer, stricter tests counting for more.
 - Shows your top 3 picks as cards, then every matching variant in a table with an Index rating (fixed formula) and Your rating (based on your priority), with sorting and filters.
 - Links to each model's official page for comfort and convenience features.
+- Has an **About** panel (top right) that explains in simple terms what CRAMAS is, how to use it, how to read the ratings and what it does not do.
+- Has a **Light mode** switch (top right). Dark is the default. Your choice is kept in the page address (`?theme=light`).
 
 ## How the ranking works
 
@@ -55,6 +52,8 @@ The free hosted app goes to sleep when nobody is using it, so the first load can
    "Price tier" rewards a higher price inside your range as a rough guide to more car for the money, because size, power and feature data is mostly missing.
 3. **Safety score** is the average of the adult and child crash-test scores. Scores from the older Global NCAP protocol are divided by 1.5. Cars with no rating are ranked separately on cost only, and are never given a guessed score.
 4. **Two ratings** are shown. **Your rating** uses the priority you chose, among the cars that match your answers. **Index rating** uses the balanced weights across all cars on sale up to ₹50 lakh, so it does not change with your answers.
+
+There is no trained machine-learning model here. TOPSIS is a transparent scoring method, and the weights above are my own judgement, not learned from data.
 
 ## Cost assumptions
 
@@ -99,7 +98,7 @@ This is a sanity check on 15 scenarios I designed, not a user study or an accura
 | Data collection | requests, requests-cache, BeautifulSoup, lxml, pypdf |
 | Storage | SQLite |
 | Ranking | TOPSIS written from scratch with NumPy and pandas |
-| App | Streamlit with a custom dark theme and an HTML and CSS results table, hosted on Streamlit Community Cloud |
+| App | Streamlit with a dark theme and a Light mode switch, an About panel, and an HTML and CSS results table, hosted on Streamlit Community Cloud |
 
 ## Run it locally
 
@@ -130,4 +129,4 @@ The app reads the small files in `app_data/`. The raw, scraped and intermediate 
 
 ## Planned next
 
-Custom weights, a compare view, reset filters and a share link; diesel data for the top models; fixing the official links. Later ideas: a power and torque filter once the data exists, on-road price, a features filter and a resale-value model. None of these are built yet. Basically will try to fill the known gaps.
+Custom weights, a compare view, reset filters and a share link; diesel data for the top models; fixing the official links. Later ideas: a power and torque filter once the data exists, on-road price, a features filter and a resale-value model. None of these are built yet. The main aim is to fill the known gaps.
